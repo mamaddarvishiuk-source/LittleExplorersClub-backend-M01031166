@@ -1,0 +1,229 @@
+{
+  "info": {
+    "_postman_id": "98cc7bb9-3bc4-4e8a-a992-d872a8a06ea6",
+    "name": "Little-Explorers-Club",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60464897",
+    "_collection_link": "https://go.postman.co/collection/60464897-98cc7bb9-3bc4-4e8a-a992-d872a8a06ea6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "A - GET lessons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/lessons",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "lessons"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "B - POST order",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Mohammad Darvishi\",\n    \"phone\": \"07490892423\",\n    \"lessonIDs\": [1001,1004],\n    \"spaces\": [2,1]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/orders",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "B2 - GET orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/orders",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "C - PUT lesson",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"location\": \"Hendon\", \"price\": 100, \"space\": 3 }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/lessons/6afc56c382f3697bcf570571",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "lessons",
+            "6afc56c382f3697bcf570571"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "D - DELETE order",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/orders/6b0eaf18e7511db0f8225464",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "orders",
+            "6b0eaf18e7511db0f8225464"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E - GET image",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/images/maths.png",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "images",
+            "maths.png"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E2 - GET missing image",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/images/nothing.png",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "images",
+            "nothing.png"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "F - GET search",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/search?q=art",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "art"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "G - GET teachers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/teachers",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "teachers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "G2 - GET teacher lessons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/teachers/6b0579bdd5bac50bb9f812c5/lessons",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "teachers",
+            "6b0579bdd5bac50bb9f812c5",
+            "lessons"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "H - GET enrolment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/enrolment/1001",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "enrolment",
+            "1001"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
